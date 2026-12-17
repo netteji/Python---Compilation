@@ -1,0 +1,4 @@
+# Character Frequency
+
+from collections import Counter
+print(Counter("banana"))
